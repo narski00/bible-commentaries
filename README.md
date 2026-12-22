@@ -1,0 +1,22 @@
+# Bible commentaries
+
+Freely licensed Bible commentaries, converted by verse for a Bible reading app. The files are under [Releases](../../releases).
+
+| File | Work | Terms |
+|---|---|---|
+| `Kretzmann.zip` | Paul E. Kretzmann, *Popular Commentary of the Bible* (Concordia Publishing House, St. Louis, 1921–24), from the text of the [Kretzmann Project](https://kretzmannproject.org) | Public domain |
+| `TyndaleNotes.zip` | *Tyndale Open Study Notes*, copyright © 2022 by Tyndale House Publishers | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com. The converted file is under the same licence, CC BY-SA 4.0.
+
+## What was changed
+- Only the form: the text is divided by verse and packed. The wording is that of the sources, including the scanning errors left in Kretzmann.
+- Kretzmann: footnotes stand at the end of their entry; verse marks damaged in scanning were mended. The topical articles are not included.
+- Tyndale: verse numbers were moved in two places (3 John 15 to 14, Revelation 12:18 to 13:1). Pictures, maps and the dictionary are not included.
+
+## Format
+SWORD module layout (`zCom4`, zlib, a block per chapter, KJV verse numbers), with one difference: a verse can hold several notes. Each note is the character U+001E, a line of JSON (`v2`, `c2`: where the passage ends;
+`a`: author; `y`: year; `src`: work), and HTML. A note that runs into a later chapter has a pointer `{"p":[chapter, verse, number]}` at verse 0 of that chapter. Other SWORD programs will show the JSON as text.
+`index.json` lists the files.
+
+Mistakes in the conversion can be reported under Issues.
