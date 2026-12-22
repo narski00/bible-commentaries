@@ -15,6 +15,7 @@ Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publis
 ## What was changed
 - Only the form: the text is divided by verse and packed. The wording is that of the sources, apart from the scanning errors mended in Kretzmann.
 - Kretzmann 1.1: about 4,700 scanning errors were corrected against several scans of the printed volumes and the King James text (wrong or broken words, capitals, numbers, missing words). Small slips certainly remain.
+- Kretzmann 1.2: about 7,000 more corrections: spaces, punctuation and bold type, some words, headings and misplaced passages. About 50 names and words that differed from the King James text, most of them misprints of the book itself, now follow it.
 - Kretzmann: footnotes stand at the end of their entry; verse marks damaged in scanning were mended. The topical articles are not included.
 - Tyndale: verse numbers were moved in two places (3 John 15 to 14, Revelation 12:18 to 13:1). Pictures and maps are not included.
 - Tyndale dictionary: the articles were linked to the verses they are about; pictures, maps, charts and lists of contents were left out.
