@@ -7,6 +7,9 @@ Freely licensed Bible commentaries, converted by verse for a Bible reading app. 
 | `Kretzmann.zip` | Paul E. Kretzmann, *Popular Commentary of the Bible* (Concordia Publishing House, St. Louis, 1921–24), from the text of the [Kretzmann Project](https://kretzmannproject.org) | Public domain |
 | `TyndaleNotes.zip` | *Tyndale Open Study Notes*, copyright © 2022 by Tyndale House Publishers | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `TyndaleDictionary.zip` | *Tyndale Open Bible Dictionary*, copyright © 2023 by Tyndale House Publishers | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `Fathers.zip` | Church fathers and some later writers: about 92,000 excerpts by verse, and 33 whole commentaries, from the [Historical Christian Faith](https://github.com/HistoricalChristianFaith) project's Commentaries Database and Writings Database | Public domain, see below |
+
+Church fathers: old printed translations whose copyright has expired (mostly the Oxford Library of Fathers and the Ante-Nicene and Nicene and Post-Nicene Fathers), and translations by AI that the project has given to the public domain. The AI translations, about a third of the excerpts, are marked (`mt`). Excerpts whose source or rights were unclear were left out. If you hold rights to something here, please open an issue and it will be removed.
 
 Adapted from Tyndale Open Bible Dictionary. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com. The converted file is under the same licence, CC BY-SA 4.0.
 
@@ -19,11 +22,13 @@ Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publis
 - Kretzmann: footnotes stand at the end of their entry; verse marks damaged in scanning were mended. The topical articles are not included.
 - Tyndale: verse numbers were moved in two places (3 John 15 to 14, Revelation 12:18 to 13:1). Pictures and maps are not included.
 - Tyndale dictionary: the articles were linked to the verses they are about; pictures, maps, charts and lists of contents were left out.
+- Church fathers: excerpts were selected, some replaced by an older translation of the same passage, and titles shortened. The whole works were divided by verse; editors' footnotes and prefaces were left out. The divisions were made by a program and checked by samples, so some passages may stand at a neighbouring verse. Augustine on the Psalms is the shortened edition; Origen on Matthew and John are only in part.
 
 ## Format
 SWORD module layout (`zCom4`, zlib, a block per chapter, KJV verse numbers), with one difference: a verse can hold several notes. Each note is the character U+001E, a line of JSON (`v2`, `c2`: where the passage ends;
 `a`: author; `y`: year; `src`: work), and HTML. A note that runs into a later chapter has a pointer `{"p":[chapter, verse, number]}` at verse 0 of that chapter. Other SWORD programs will show the JSON as text.
 The dictionary is different (`Articles=1` in its .conf): `articles.json` holds `list`, the articles as [title, HTML], and `at`, the numbers of the articles for each verse.
+`Fathers.zip` also holds the whole works: `works.json` lists them with the sections for each chapter ([first verse, last verse, section number]), and `works.dat` holds the sections as [heading, HTML], 20 at a time, zlib-compressed.
 `index.json` lists the files.
 
 Mistakes in the conversion can be reported under Issues.
