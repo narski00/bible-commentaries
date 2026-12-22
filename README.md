@@ -5,6 +5,7 @@ Freely licensed Bible commentaries, converted by verse for a Bible reading app. 
 | File | Work | Terms |
 |---|---|---|
 | `Kretzmann.zip` | Paul E. Kretzmann, *Popular Commentary of the Bible* (Concordia Publishing House, St. Louis, 1921–24), from the text of the [Kretzmann Project](https://kretzmannproject.org) | Public domain |
+| `Jacobs.zip` | *The Lutheran Commentary* on the New Testament, edited by Henry Eyster Jacobs (12 volumes, Christian Literature Co., New York, 1895–98), from scans at the [Internet Archive](https://archive.org) | Public domain |
 | `TyndaleNotes.zip` | *Tyndale Open Study Notes*, copyright © 2022 by Tyndale House Publishers | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `TyndaleDictionary.zip` | *Tyndale Open Bible Dictionary*, copyright © 2023 by Tyndale House Publishers | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `Fathers.zip` | Church fathers and some later writers: about 92,000 excerpts by verse, and 33 whole commentaries, from the [Historical Christian Faith](https://github.com/HistoricalChristianFaith) project's Commentaries Database and Writings Database | Public domain, see below |
@@ -22,6 +23,7 @@ Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publis
 - Kretzmann: footnotes stand at the end of their entry; verse marks damaged in scanning were mended. The topical articles are not included.
 - Tyndale: verse numbers were moved in two places (3 John 15 to 14, Revelation 12:18 to 13:1). Pictures and maps are not included.
 - Tyndale dictionary: the articles were linked to the verses they are about; pictures, maps, charts and lists of contents were left out.
+- The Lutheran Commentary: made again from two to four scans of each volume, with the Greek and damaged places read from pictures of the pages. In samples there is about one small slip (punctuation, a letter, now and then a number in a reference) in 15 to 50 places. Some footnotes in Mark, the letters to Timothy and Titus, Philemon and Hebrews have lost their mark and stand at the end of the entry.
 - Church fathers: excerpts were selected, some replaced by an older translation of the same passage, and titles shortened. The whole works were divided by verse; editors' footnotes and prefaces were left out. The divisions were made by a program and checked by samples, so some passages may stand at a neighbouring verse. Augustine on the Psalms is the shortened edition; Origen on Matthew and John are only in part.
 
 ## Format
