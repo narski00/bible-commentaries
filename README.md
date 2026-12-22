@@ -10,7 +10,8 @@ Freely licensed Bible commentaries, converted by verse for a Bible reading app. 
 Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com. The converted file is under the same licence, CC BY-SA 4.0.
 
 ## What was changed
-- Only the form: the text is divided by verse and packed. The wording is that of the sources, including the scanning errors left in Kretzmann.
+- Only the form: the text is divided by verse and packed. The wording is that of the sources, apart from the scanning errors mended in Kretzmann.
+- Kretzmann 1.1: about 4,700 scanning errors were corrected against several scans of the printed volumes and the King James text (wrong or broken words, capitals, numbers, missing words). Small slips certainly remain.
 - Kretzmann: footnotes stand at the end of their entry; verse marks damaged in scanning were mended. The topical articles are not included.
 - Tyndale: verse numbers were moved in two places (3 John 15 to 14, Revelation 12:18 to 13:1). Pictures, maps and the dictionary are not included.
 
