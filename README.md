@@ -11,6 +11,7 @@ Freely licensed Bible commentaries, converted by verse for a Bible reading app. 
 | `Fathers.zip` | Church fathers and some later writers: about 92,000 excerpts by verse, and 33 whole commentaries, with the translators' names, from the [Historical Christian Faith](https://github.com/HistoricalChristianFaith) project's Commentaries Database and Writings Database | Public domain, see below |
 | `LatinDict.zip` | A Latin-English dictionary: Lewis and Short, *A Latin Dictionary* (1879), from the [Perseus Digital Library](http://www.perseus.tufts.edu); parsing of the word forms made with Morpheus (Perseus; Johan Winge's fork); short meanings from [Wiktionary](https://en.wiktionary.org) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `LSJ.zip` | Liddell, Scott and Jones, *A Greek-English Lexicon*, the words of the Greek Bible: Translators Formatted full LSJ Bible lexicon (TFLSJ) of [STEPBible](https://www.stepbible.org), Tyndale House Cambridge; only the layout was changed | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `FinAgricola.zip`, `FinAgricolaNyk.zip` | Two Bible texts: Mikael Agricola, *Se Wsi Testamentti* (1548) and the parts of the Old Testament he translated (1551–52), in his own spelling and in today's, from [finbible.net](https://finbible.net) | Public domain; the source says its texts may be freely copied |
 
 Church fathers: old printed translations whose copyright has expired (mostly the Oxford Library of Fathers and the Ante-Nicene and Nicene and Post-Nicene Fathers), and translations by AI that the project has given to the public domain. The AI translations, about a third of the excerpts, are marked (`mt`). Excerpts whose source or rights were unclear were left out. If you hold rights to something here, please open an issue and it will be removed.
 
@@ -29,8 +30,11 @@ Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publis
 - Church fathers: excerpts were selected, some replaced by an older translation of the same passage, and titles shortened. The whole works were divided by verse; editors' footnotes and prefaces were left out. The divisions were made by a program and checked by samples, so some passages may stand at a neighbouring verse. Augustine on the Psalms is the shortened edition; Origen on Matthew and John are only in part.
 - Church fathers 1.1: the translator and the year of the first edition were added, from the old volumes and the project's own notes; where they are not known, that is left open. 61 excerpts from a modern translation (Clement, Stromata, book 3) were removed.
 - Latin dictionary: the entries of Lewis and Short are unchanged in wording; the inflected forms were linked to their lemmas and parsing, and the first Wiktionary meanings of each lemma shortened. It has its own layout (`Dictionary=la` in its .conf), read only by the app.
+- Agricola: the wording is that of the source. Verses are numbered after the Finnish Bible of 1933/38, matched by a program, so a verse may here and there stand one off; headings, prefaces and reference marks were left out. Verses that the source joins stand together.
 
 ## Format
+The two Agricola files are ordinary Bible modules (`zText4`), with one line of their own in the .conf (`Numbering`), read only by the app. The rest of this section is about the others.
+
 SWORD module layout (`zCom4`, zlib, a block per chapter, KJV verse numbers), with one difference: a verse can hold several notes. Each note is the character U+001E, a line of JSON (`v2`, `c2`: where the passage ends;
 `a`: author; `y`: year; `src`: work), and HTML. A note that runs into a later chapter has a pointer `{"p":[chapter, verse, number]}` at verse 0 of that chapter. Other SWORD programs will show the JSON as text.
 The dictionary is different (`Articles=1` in its .conf): `articles.json` holds `list`, the articles as [title, HTML], and `at`, the numbers of the articles for each verse.
